@@ -1,0 +1,4 @@
+System started
+User logged in
+File opened
+User logged out
